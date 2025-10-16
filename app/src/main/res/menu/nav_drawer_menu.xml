@@ -1,0 +1,12 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_basic_info" android:title="Basic Info" />
+    <item android:id="@+id/nav_my_order" android:title="My Orders" />
+    <item android:id="@+id/nav_statement" android:title="Statement" />
+    <item android:id="@+id/nav_favorite" android:title="Favorites" />
+    <item android:id="@+id/nav_language" android:title="Language" />
+    <item android:id="@+id/nav_notifications" android:title="Notifications" />
+    <item android:id="@+id/nav_support" android:title="Support" />
+    <item android:id="@+id/nav_warranty" android:title="Warranty" />
+    <item android:id="@+id/nav_about" android:title="About" />
+    <item android:id="@+id/nav_logout" android:title="Logout" />
+</menu>

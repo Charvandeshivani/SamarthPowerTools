@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Power Tools</string>
+
+    <!-- Navigation -->
+    <string name="back">Back</string>
+    <string name="categories">Categories</string>
+    <string name="search">Search</string>
+    <string name="menu">Menu</string>
+    <string name="search_here">Search here</string>
+    <string name="view_all">View all</string>
+    <string name="subcategories">Subcategories</string>
+
+    <!-- Category Names -->
+    <string name="power_tools">POWER TOOLS</string>
+    <string name="power_tools_abrasives">POWER TOOLS\nABRASIVES</string>
+    <string name="power_tools_accessories">POWER TOOLS\nACCESSORIES</string>
+    <string name="power_tools_spares">POWER TOOLS\nSPARES</string>
+    <string name="agriculture_tools">AGRICULTURE\nTOOLS, ACCESSORIES\n&amp; SPARES</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Cart/Product -->
+    <string name="product">Product</string>
+    <string name="product_name">Product Name</string>
+    <string name="price_default">₹ 783</string>
+    <string name="remove">Remove</string>
+    <string name="decrease">Decrease</string>
+    <string name="increase">Increase</string>
+    <string name="quantity_default">1</string>
+    <string name="total_label">Total: </string>
+
+    <!-- Sign Up / Auth -->
+    <string name="app_logo">App Logo</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_up_subtitle">Sign up to get started</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="terms_conditions_text">I agree to the Terms &amp; Conditions and Privacy Policy</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="or_text">OR</string>
+    <string name="sign_up_with_google">Sign up with Google</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login">Login</string>
+</resources>
